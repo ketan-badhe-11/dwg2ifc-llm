@@ -1,0 +1,31 @@
+name: dwg2ifc-llm
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.11
+  - pip
+  - pip:
+    - ezdxf
+    - shapely
+    - rtree
+    - geopandas
+    - pytesseract
+    - pdfminer.six
+    - pillow
+    - opencv-python
+    - torch
+    - transformers
+    - peft
+    - datasets
+    - qdrant-client
+    - sentence-transformers
+    - ifcopenshell
+    - pythonocc-core
+    - psycopg2-binary
+    - sqlalchemy
+    - fastapi
+    - uvicorn
+    - pydantic
+    - typer
+    - rich

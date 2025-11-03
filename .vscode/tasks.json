@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Make env",
+            "type": "shell",
+            "command": "make env",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run DB",
+            "type": "shell",
+            "command": "make up",
+            "problemMatcher": []
+        },
+        {
+            "label": "Index RAG",
+            "type": "shell",
+            "command": "make index",
+            "problemMatcher": []
+        },
+        {
+            "label": "Full Run",
+            "type": "shell",
+            "command": "make demo",
+            "problemMatcher": [],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Preview IFC",
+            "type": "shell",
+            "command": "python -m src.viewer.preview --file ./data/out/model.ifc",
+            "problemMatcher": []
+        }
+    ]
+}
